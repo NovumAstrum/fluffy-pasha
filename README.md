@@ -20,6 +20,7 @@ an archival repository of photographic evidence concerning **fluffy pasha**, mai
 | |
 |:---:|
 | ![camera inspection](photos/2026-12-27-camera-inspection.jpg)<br>*figure 1: the pasha audits the equipment.* |
+| ![looking up](photos/2026-12-26-looking-up.jpeg)<br>*figure 2: the pasha recreates the Willem Dafoe looking up meme.* |
 
 ## submitting evidence
 
