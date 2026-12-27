@@ -1,0 +1,29 @@
+# فلفی پاشا (Fluffy Pasha)
+
+an archival repository of photographic evidence concerning **fluffy pasha**, maintained jointly by his two primary human staff members.
+
+![fluffy pasha inspecting the camera at very close range](photos/2026-12-27-camera-inspection.jpg)
+
+## dossier
+
+| field | finding |
+|---|---|
+| **rank** | pasha (self-appointed) |
+| **appearance** | white, extremely fluffy, pink nose |
+| **primary occupation** | sleeping on warm surfaces, staring at walls |
+| **secondary occupation** | demanding food immediately after receiving food |
+| **known aliases** | the pasha, monsieur fluff |
+| **staff** | [@NovumAstrum](https://github.com/NovumAstrum) & [@mWaleedh](https://github.com/mWaleedh) |
+
+## gallery
+
+| |
+|:---:|
+| ![camera inspection](photos/2026-12-27-camera-inspection.jpg)<br>*figure 1: the pasha audits the equipment.* |
+
+## submitting evidence
+
+1. add photos to `photos/`, named `YYYY-MM-DD-description.jpg` (or `.webp`).
+2. keep each file under 1 MB, so `git clone` doesn't take three business days.
+3. add the photo to the gallery with a figure number and caption.
+4. no dog photos.
