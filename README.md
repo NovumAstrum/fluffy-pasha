@@ -12,8 +12,8 @@ an archival repository of photographic evidence concerning **fluffy pasha**, mai
 | **appearance** | white, extremely fluffy, pink nose |
 | **primary occupation** | sleeping on warm surfaces, staring at walls |
 | **secondary occupation** | demanding food immediately after receiving food |
+| **key highlight** | looks like enver pasha (minus the war crimes) |
 | **known aliases** | the pasha, monsieur fluff |
-| **key highlight** | looks a little like enver pasha (minus the war crimes) |
 | **staff** | [@NovumAstrum](https://github.com/NovumAstrum) & [@mWaleedh](https://github.com/mWaleedh) |
 
 ## gallery
