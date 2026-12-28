@@ -2,7 +2,7 @@
 
 an archival repository of photographic evidence concerning **fluffy pasha**, maintained jointly by his two primary human staff members.
 
-![fluffy pasha posing_for_camera](photos/2026-12-28-poses-for-camera.jpg)
+![fluffy pasha posing for camera](photos/2026-12-28-posing-for-camera.jpeg)
 
 ## dossier
 
