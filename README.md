@@ -21,7 +21,7 @@ an archival repository of photographic evidence concerning **fluffy pasha**, mai
 |:---:|
 | ![camera inspection](photos/2026-12-27-camera-inspection.jpg)<br>*figure 1: the pasha audits the equipment.* |
 | ![looking up](photos/2026-12-26-looking-up.jpeg)<br>*figure 2: the pasha recreates the Willem Dafoe looking up meme.* |
-| ![looking up](photos/2026-12-26-looking-up.jpeg)<br>*figure 2: 06:00 AM: the pasha demands his first meal of the day.* |
+| ![looking up](photos/2026-12-28-demanding-food-1.jpeg)<br>*figure 2: 06:00 AM: the pasha demands his first meal of the day.* |
 
 ## submitting evidence
 
