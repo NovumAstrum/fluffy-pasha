@@ -13,6 +13,7 @@ an archival repository of photographic evidence concerning **fluffy pasha**, mai
 | **primary occupation** | sleeping on warm surfaces, staring at walls |
 | **secondary occupation** | demanding food immediately after receiving food |
 | **known aliases** | the pasha, monsieur fluff |
+| **key highlight** | looks a little like enver pasha (minus the war crimes) |
 | **staff** | [@NovumAstrum](https://github.com/NovumAstrum) & [@mWaleedh](https://github.com/mWaleedh) |
 
 ## gallery
@@ -20,7 +21,7 @@ an archival repository of photographic evidence concerning **fluffy pasha**, mai
 | |
 |:---:|
 | ![camera inspection](photos/2026-12-27-camera-inspection.jpg)<br>*figure 1: the pasha audits the equipment.* |
-| ![looking up](photos/2026-12-26-looking-up.jpeg)<br>*figure 2: the pasha recreates the Willem Dafoe looking up meme.* |
+| ![looking up](photos/2026-12-26-looking-up.jpeg)<br>*figure 2: the pasha recreates the willem dafoe looking up meme.* |
 | ![demanding food 1](photos/2026-12-28-demanding-food-1.jpeg)<br>*figure 3: 06:00 am: the pasha demands his first meal of the day.* |
 
 ## submitting evidence
