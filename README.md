@@ -23,6 +23,7 @@ an archival repository of photographic evidence concerning **fluffy pasha**, mai
 | ![camera inspection](photos/2026-12-27-camera-inspection.jpg)<br>*figure 1: the pasha audits the equipment.* |
 | ![looking up](photos/2026-12-26-looking-up.jpeg)<br>*figure 2: the pasha recreates the willem dafoe looking up meme.* |
 | ![demanding food 1](photos/2026-12-28-demanding-food-1.jpeg)<br>*figure 3: 06:00 am: the pasha demands his first meal of the day.* |
+| ![neck massage](photos/2026-12-30-neck-massage.jpeg)<br>*figure 4: the pasha gets a neck massage.* |
 
 ## submitting evidence
 
